@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Chidiebere David Ezeh</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">💼 CDE<span>.</span></div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link active">Projects</a></li>
+            <li><a href="planner.html" class="nav-link">Planner</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-container" style="grid-template-columns: 1fr;">
+                <div class="hero-text" style="text-align: center;">
+                    <h1>Product & Architecture Portfolio</h1>
+                    <div class="hero-subtitle">Operational technical applications matching business intelligence with clean engineering</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="margin-top: 3rem;">
+            <div class="controls-wrapper">
+                <input type="text" id="projectSearch" class="search-input" placeholder="Search across parameters (e.g., Tech, Features)...">
+                <div class="filter-btn-group">
+                    <button class="filter-btn active" data-filter="all">All Architecture</button>
+                    <button class="filter-btn" data-filter="business">Business Systems</button>
+                    <button class="filter-btn" data-filter="tech">Core Technical</button>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Dynamically populated via projects.js -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h4>💼 CDE<span>.</span></h4>
+                <p>Connecting Technology and Enterprise Strategy</p>
+            </div>
+            <div class="footer-links">
+                <a href="about.html" class="footer-link">About</a>
+                <a href="projects.html" class="footer-link">Projects</a>
+                <a href="planner.html" class="footer-link">Planner</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+        </div>
+        <div class="footer-copy">
+            &copy; 2026 Chidiebere David Ezeh. All Rights Reserved. | COS 106 Term Project Submission
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/projects.js"></script>
+</body>
+</html>

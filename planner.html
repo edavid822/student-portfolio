@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Planner</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">💼 CDE<span>.</span></div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="planner.html" class="nav-link active">Planner</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-container" style="grid-template-columns: 1fr;">
+                <div class="hero-text" style="text-align: center;">
+                    <h1>Strategic Academic Planner</h1>
+                    <div class="hero-subtitle">Real-time target compilation, velocity tracking, and core operational planning</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="margin-top: 3rem;">
+            <div class="planner-layout">
+                <div class="left-column">
+                    <div class="planner-panel">
+                        <h3>Performance & Task Metric Dashboard</h3>
+                        <div class="stats-grid-sm">
+                            <div class="stat-box-sm">
+                                <span class="value" id="statTotal">0</span>
+                                <span class="label">Total Tasks</span>
+                            </div>
+                            <div class="stat-box-sm">
+                                <span class="value" id="statCompleted">0</span>
+                                <span class="label">Completed</span>
+                            </div>
+                            <div class="stat-box-sm">
+                                <span class="value" id="statPending">0</span>
+                                <span class="label">Pending</span>
+                            </div>
+                            <div class="stat-box-sm">
+                                <span class="value" id="statProgress">0%</span>
+                                <span class="label">Velocity</span>
+                            </div>
+                        </div>
+
+                        <form class="task-form" id="taskForm" onsubmit="return false;">
+                            <div class="form-group-inline">
+                                <label for="taskName">Task Description</label>
+                                <input type="text" id="taskName" class="form-control-inline" placeholder="Enter target objective..." required>
+                            </div>
+                            <div class="form-group-inline">
+                                <label for="taskPriority">Priority Tier</label>
+                                <select id="taskPriority" class="form-control-inline">
+                                    <option value="High">High Priority</option>
+                                    <option value="Medium" selected>Medium Priority</option>
+                                    <option value="Low">Low Priority</option>
+                                </select>
+                            </div>
+                            <div class="form-group-inline">
+                                <label for="taskCategory">Matrix Domain</label>
+                                <select id="taskCategory" class="form-control-inline">
+                                    <option value="Study" selected>Study Mat</option>
+                                    <option value="Work">Corporate</option>
+                                    <option value="Business">Venture</option>
+                                    <option value="Personal">Personal Core</option>
+                                </select>
+                            </div>
+                            <div class="form-group-inline">
+                                <label for="taskDate">Due Target</label>
+                                <input type="date" id="taskDate" class="form-control-inline" required>
+                            </div>
+                            <button type="button" id="addTaskBtn" class="btn btn-primary" style="padding: 0.65rem 1.5rem;">Append</button>
+                        </form>
+
+                        <div class="task-list" id="taskList">
+                            <!-- Injected dynamically via planner.js -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="right-column">
+                    <div class="streak-counter">
+                        <span class="streak-number" id="streakDays">0</span>
+                        <span style="text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; font-weight: 600;">Active Deep Work Streak</span>
+                        <button id="resetStreakBtn" style="margin-top: 1rem; padding: 0.3rem 1rem; font-size: 0.75rem; background: rgba(255,255,255,0.2); border: none; color: white; border-radius: 4px; cursor: pointer;">Increment Streak</button>
+                    </div>
+
+                    <div class="planner-panel" style="padding: 2rem;">
+                        <h3>Venture Ideation Sandbox</h3>
+                        <textarea id="quickNotes" class="notes-area" placeholder="Jot down execution insights, architectural specs, or venture ideas here..."></textarea>
+                        <p style="font-size: 0.75rem; color: var(--text-muted);">Persistence context auto-syncs with localStorage structures real-time.</p>
+                    </div>
+
+                    <div class="planner-panel" style="padding: 2rem;">
+                        <h3>Strategic Milestones</h3>
+                        <ul class="feature-list" style="font-size: 0.9rem;">
+                            <li>Complete comprehensive COS106 engineering architecture</li>
+                            <li>Formulate systems for scalable business networking</li>
+                            <li>Isolate core modern web application frameworks</li>
+                            <li>Submit professional structural online asset portfolio</li>
+                            <li>Analyze 5 foundational enterprise management texts</li>
+                            <li>Participate in executive technical engineering forums</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h4>💼 CDE<span>.</span></h4>
+                <p>Connecting Technology and Enterprise Strategy</p>
+            </div>
+            <div class="footer-links">
+                <a href="about.html" class="footer-link">About</a>
+                <a href="projects.html" class="footer-link">Projects</a>
+                <a href="planner.html" class="footer-link">Planner</a>
+                <a href="contact.html" class="footer-link">Contact</a>
+            </div>
+        </div>
+        <div class="footer-copy">
+            &copy; 2026 Chidiebere David Ezeh. All Rights Reserved. | COS 106 Term Project Submission
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/planner.js"></script>
+</body>
+</html>
